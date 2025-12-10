@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nika Stroy — Строительная компания</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header__container">
+        <!-- Логотип -->
+        <div class="logo">
+            
+        </div>
+
+        <!-- Меню -->
+       <nav class="nav">
+            <a href="#about">О Нас</a>
+            <a href="#projects">Наши Проекты</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <!-- Контакты справа -->
+        <div class="header__contacts">
+            <div class="work-hours">Работаем: С 9:00 До 18:00</div>
+            <div class="phone">📞 <a href="tel:89511114229">8 (951) 111-42-29</a></div>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+        <h1>СТРОИТЕЛЬСТВО И ПРОЕКТИРОВАНИЕ ЗАГОРОДНЫХ ДОМОВ</h1>
+        <a href="#contacts" class="btn">Связаться с нами</a>
+    </div>
+</section>
+
+
+<section class="promo" id="about">
+
+  <div class="content">
+      <h2>«КРЫША НАД ГОЛОВОЙ – НАША РАБОТА»</h2>
+
+      <p>«Ника-строй» – строим быстровозводимые дома под ключ в Челябинске и области.</p>
+      <p>Загородные дома для круглогодичного и сезонного проживания от эконом-класса до многомодульных коттеджей – в каталоге 30+ проектов.</p>
+      <p>Возводим по снип: тепло, безопасно, с гарантией. Используем сертифицированные, экологичные материалы. Строим быстро – без потери качества и с фиксированной ценой. Ваш дом – готов к заселению в срок, без скрытых платежей, с гарантией.</p>
+  </div>
+
+  <div class="cards-wrap">
+      <div class="cards-bg"></div>
+
+      <div class="cards">
+        <div class="card">
+          <h3>100% ФИКСИРОВАННЫЕ ЦЕНЫ</h3>
+          <p>Мы не изменим стоимость в процессе строительных работ. Риски, связанные с подорожанием материалов, берем на себя.</p>
+      </div>
+
+      <div class="card">
+          <h3>ПРЕДОСТАВЛЯЕМ ЦЕНЫ НИЖЕ КОНКУРЕНТОВ</h3>
+          <p>В 95% случаев мы предлагаем заказчику цену ниже, чем другие строители, работающие в Челябинске и области.</p>
+      </div>
+
+      <div class="card">
+          <h3>СОБЛЮДЕНИЕ СРОКОВ</h3>
+          <p>
+            Сроки строительства для нас – задача номер один. Среди выполненных работ есть большое количество досрочно сданных объектов</p>
+      </div>
+      </div>
+  </div>
+
+</section>
+
+
+<section class="projects" id="projects">
+    <div class="container projects__container">
+        <h2>НАШИ ПРОЕКТЫ</h2>
+        
+        <!-- Первый ряд — всегда видим -->
+        <div class="projects__grid" id="projectsGrid">
+            <!-- Карточка 1 -->
+            <div class="project-card">
+                <img src="css/images/dom1.png" alt="Истоки" width="460" height="492">
+                <div class="project-card__content">
+                    <h3>Истоки</h3>
+                    <p><strong>Размер:</strong> 97 кв.м</p>
+                    <p><strong>Цена:</strong> 2 619 000 руб.</p>
+                    <a href="#contacts" class="project-link">Подробнее →</a>
+                </div>
+            </div>
+        
+
+            <!-- Карточка 2 -->
+            <div class="project-card">
+                <img src="css/images/dom2.png" alt="Алкмена" width="460" height="492">
+                <div class="project-card__content">
+                    <h3>Алкмена</h3>
+                    <p><strong>Размер:</strong> 91.3 кв.м</p>
+                    <p><strong>Цена:</strong> 2 647 700 руб.</p>
+                    <a href="#contacts" class="project-link">Подробнее →</a>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="project-card">
+                <img src="css/images/dom3.png" alt="Муски" width="460" height="492">
+                <div class="project-card__content">
+                    <h3>Муски</h3>
+                    <p><strong>Размер:</strong> 70.71 кв.м</p>
+                    <p><strong>Цена:</strong> 1 900 000 руб.</p>
+                    <a href="#contacts" class="project-link">Подробнее →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Кнопка "Еще проекты" -->
+        <button id="loadMoreBtn" class="btn btn-secondary">Еще проекты</button>
+        <!-- Внутри .projects__container, после .projects__grid -->
+        <button id="collapseBtn" class="btn btn-secondary" style="display: none;">Свернуть проекты</button>
+    </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="arrow left">&#10094;</div>
+  <div class="reviews-container">
+
+    <div class="review-item">
+      <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            Давно хотел собственный дом. Настоящий символ прошлых времен, но сделан по-современному и с изобретательным подходом к делу. Раньше полагал, что подобные дома влетают в копеечку. Когда попал на сайт данной компании, заинтересовался, обратился за консультацией, оказалось постройка дома довольно доступна. Выполненной работой удовлетворен, всем рекомендую!
+          </p>
+      </div>
+          <div class="review-author">
+              <img src="css/images/avatar1.png" alt="avatar">
+              <span>Фёдор Васильевич</span>
+          </div>
+    </div>
+
+    <div class="review-item">
+      <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            Всем без исключения, кто собирается иметь свой комфортабельный и теплый дом, намереваюсь рекомендовать эту специализированную компанию. Парни управились с поставленными задачами, кроме этого, осуществили абсолютно все наши просьбы относительно внешнего вида дома. Весьма порадовала разумная ценовая политика предприятия и возможность заказывать постройку оплачивая по частям.
+          </p>
+      </div>
+          <div class="review-author">
+              <img src="css/images/avatar2.png" alt="avatar">
+              <span>Нина Афанасьева</span>
+          </div>
+    </div>
+
+    <div class="review-item">
+      <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            Наш домик хорошо держит тепло, потому экономность отопительных приборов очень большая. Команда, выполнившая строительство, освободила меня от потребности проводить коммуникации и размышлять об удобствах. Все сделано профессионально, полученный результат оцениваю как пятерка
+          </p>
+      </div>
+          <div class="review-author">
+              <img src="css/images/avatar3.png" alt="avatar">
+              <span>Анна Ельшина</span>
+          </div>
+    </div>
+
+    <div class="review-item">
+      <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            При содействии данной компании мы имеем дом, о каком постоянно воображали, по разумной стоимости, кроме того так скоро, что сами не могли поверить в вероятность этого. Над проектом жилища трудились две бригады, все дружелюбные и обязательные, все нам рассказывали и показывали, потому проверять цикл строительства мы имели возможность самостоятельно.
+          </p>
+      </div>
+          <div class="review-author">
+              <img src="css/images/avatar4.png" alt="avatar">
+              <span>Андрей Долин</span>
+          </div>
+    </div>
+
+    <div class="review-item">
+      <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            Заказывали дом у этой компании, понравилось выполнение сметной стоимости и установленных сроков. Через полгода в дополнение к дому заказали баню. Для постройки дома и баньки мы избрали оцилиндрованное бревно, поэтому комбинация удалась отличная. Наглядеться не можем современно сделанной работой, на которую мы не очень истратились.
+          </p>
+      </div>
+          <div class="review-author">
+              <img src="css/images/avatar5.png" alt="avatar">
+              <span>Алексей Бутовский</span>
+          </div>
+    </div>
+    <div class="review-item">
+      <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            Раньше мы считали, что свой домик — это несбыточная фантазия! Благодаря содействии родственников и собственным сбережениям, мы накопили средства. Только кому их вверить? Теперь нам известно, что лучше работать с парнями из Ника строй. Большое спасибо приятелям, которые научили нас, кто может высококачественно, быстро и достаточно дешево построить дом в нашем городке.
+          </p>
+      </div>
+          <div class="review-author">
+              <img src="css/images/avatar6.png" alt="avatar">
+              <span>Кирилл и Яна Барановы</span>
+          </div>
+    </div>
+
+  </div>
+  <div class="arrow right">&#10095;</div>
+  <div class="dots"></div>
+</section>
+
+<section class="form" id="contacts">
+    <div class="container form__container">
+        <h2>ЗАПОЛНИТЬ ЗАЯВКУ</h2>
+
+        <form id="contactForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="city">Город</label>
+                    <input type="text" id="city" name="city" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="service">Что вас интересует?</label>
+                <select id="service" name="service" required>
+                    <option value="" disabled selected>Выберите услугу</option>
+                    <option value="dom">Строительство дома</option>
+                    <option value="remont">Ремонт/реконструкция</option>
+                    <option value="proekt">Проектирование</option>
+                    <option value="konsult">Консультация</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="details">Детали</label>
+                <textarea id="details" name="details" rows="5" placeholder="Расскажите подробнее о вашем проекте..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">ОТПРАВИТЬ</button>
+        </form>
+    </div>
+</section>
+
+<script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A0fc7870e7251c4b5f3cd8ea6ded26106f8d7455bdef9a615a5fc986f49ebe847&amp;width=100%25&amp;height=500&amp;lang=ru_RU&amp;scroll=true"></script>
+
+
+<footer class="footer">
+    <div class="footer-container">
+  <div class="info-block">
+    <img class="icon" src="css/images/solar_call-chat-outline.png" alt="solar_call-chat-outline">
+    <div class="text-footer">
+      <strong>ПОЗВОНИТЕ НАМ</strong><br />
+      <a href="tel: +79511114229">+7 (951) 111-42-29</a>
+    </div>
+  </div>
+
+  <div class="info-block">
+    <img class="icon" src="css/images/solar_point-on-map-outline.png" alt="solar_point-on-map-outline">
+    <div class="text-footer">
+      <strong>Г. ЧЕЛЯБИНСК, УЛ. БАЖОВА<br />
+      Д. 91А, 3 ПОДЪЕЗД, 2 ЭТАЖ,<br />
+      14 ОФИС (ТОК БАЖОВСКИЙ)</strong>
+    </div>
+  </div>
+
+  <div class="info-block">
+    <img class="icon" src="css/images/solar_pen-new-round-outline.png" alt="solar_pen-new-round-outline">
+    <div class="text-footer">
+      <strong>ЗАПОЛНИТЕ ЗАЯВКУ</strong><br />
+      Мы вам позвоним
+    </div>
+  </div>
+</div>
+    <div class="container footer__container">
+        <p>© 2025 Nika Stroy. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
